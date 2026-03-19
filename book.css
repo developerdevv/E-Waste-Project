@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #e9e9e9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.card {
+  width: 1000px;
+  max-width: 95%;
+  height: 540px;
+  background: #ffffff;
+  border-radius: 28px;
+  display: flex;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.18);
+}
+
+
+.left-section {
+  width: 45%;
+  background-image: url("freepickup.jpeg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.left-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0,0,0,0.25),
+    rgba(0,0,0,0.05)
+  );
+}
+
+
+.left-text {
+  position: absolute;
+  top: 48px;
+  left: 40px;
+  color: #ffffff;
+  z-index: 2;
+  max-width: 280px;
+}
+
+.left-text h2 {
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.left-text p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-top: 12px;
+}
+
+
+.right-section {
+  width: 55%;
+  padding: 48px;
+  position: relative;
+  z-index: 1;
+}
+
+.right-section h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin: 8px 0 28px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+textarea {
+  height: 95px;
+  resize: none;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #1f8f4a, #2cbf6e);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease;
+}
+
+
+button:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #1b7f42, #26a95f);
+  box-shadow: 0 10px 25px rgba(46, 180, 95, 0.35);
+}
+
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 15px rgba(46, 180, 95, 0.25);
+}
+
+
+
+.card::after {
+  content: "";
+  position: absolute;
+  bottom: -200px;
+  right: -200px;
+  width: 700px;
+  height: 600px;
+
+  background:
+    radial-gradient(
+      circle at bottom right,
+      rgba(46, 180, 95, 0.28) 0%,
+      rgba(46, 180, 95, 0.20) 28%,
+      rgba(46, 180, 95, 0.12) 45%,
+      rgba(46, 180, 95, 0.05) 62%,
+      transparent 85%
+    );
+
+  pointer-events: none;
+  z-index: 0;
+}

@@ -1,0 +1,35 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+nav{
+    padding: 10px;
+    
+}
+
+img{
+    height: 20px;
+    width: 20px;
+}
+#ZeroWastePick{
+    font-size: 25px;
+    color: #15803d;
+    font-weight: 1000;
+    text-decoration: none;
+    margin: 0px 300px 0px 0px ;
+    font-family: 'Inter', sans-serif;
+    letter-spacing: 0.5px;
+    font-size: 1.3rem;
+}
+
+.container{
+    color: black;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.Search{
+    margin-left: 200px;
+}
+

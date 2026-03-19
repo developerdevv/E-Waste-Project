@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Free Pickup</title>
+  <link rel="stylesheet" href="book.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='book.css') }}">
+</head>
+<body>
+
+  <div class="card">
+
+    <div class="left-section">
+      <div class="left-text">
+        <h2>Free Doorstep Pickup</h2>
+        <p>
+          Dispose your e-waste responsibly.<br>
+          We pick it up. You make an impact 🌱
+        </p>
+      </div>
+    </div>
+
+    <div class="right-section">
+      <h1>Book Free Pickup</h1>
+      <p class="subtitle">
+        Schedule a free doorstep pickup for your e-waste ♻️
+      </p>
+
+      <form>
+        <div class="row">
+          <input type="text" placeholder="Full Name">
+          <input type="number" placeholder="Phone Number">
+        </div>
+
+        <input type="text" placeholder="Pickup Address">
+
+        <div class="row">
+          <select>
+            <option>~E-waste Type~</option>
+            <option>Mobile / Laptop</option>
+            <option>Home Appliances</option>
+            <option>Batteries</option>
+          </select>
+          <input type="date">
+        </div>
+
+        <textarea placeholder="Additional notes (optional)"></textarea>
+
+        <button type="submit">Confirm Pickup</button>
+      </form>
+    </div>
+
+  </div>
+
+</body>
+</html>

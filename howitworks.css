@@ -1,0 +1,274 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f7f8fc;
+}
+
+.how-it-works {
+  text-align: center;
+  padding: 80px 6%;
+}
+
+.how-it-works h1 {
+  font-size: 40px;
+  font-weight: 700;
+  color: #111;
+}
+
+.subtitle {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #666;
+}
+
+.steps {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  width: 340px;
+  padding: 44px 28px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.step-tag {
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffffff;
+  padding: 6px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #15803d;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  white-space: nowrap;
+}
+
+.card img {
+  width: 96px;
+  margin: 24px auto 20px;
+  height: 96px;
+  object-fit: contain;
+  display: block;
+  padding: 8px;
+
+}
+
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #111;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.arrow {
+  display: none;
+}
+
+.cta {
+  margin-top: 50px;
+  padding: 14px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: #15803d;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.cta:hover {
+  background: #15803d;
+}
+
+
+
+
+
+.heart-icon {
+    color: var(--secondary-base)
+}
+
+.site-footer {
+  background: #000000;
+  color: #ffffff;
+  font-family: "Inter", Arial, sans-serif;
+  width: 100%;
+  font-size: 1.4rem;
+  margin-top: 10rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-logo {
+  color: #15803d;
+  font-size: 26px;
+  margin-bottom: 14px;
+}
+
+.footer-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #ffffff;
+}
+
+.footer-title {
+  font-size: 16px;
+  margin-bottom: 16px;
+  position: relative;
+  color: #15803d
+}
+
+.footer-title::after {
+  content: "";
+  width: 32px;
+  height: 2px;
+  background: #15803d;
+  display: block;
+  margin-top: 6px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #22c55e;
+}
+
+.footer-col p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.footer-social {
+  margin-top: 16px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  background: #15803d;
+  color: #000000;
+  border-radius: 50%;
+  margin-right: 8px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.footer-social a:hover {
+  background: #ffffff;
+}
+
+.footer-newsletter {
+  display: flex;
+  margin-top: 12px;
+}
+
+.footer-newsletter input {
+  flex: 1;
+  padding: 10px 12px;
+  border: none;
+  outline: none;
+  border-radius: 6px 0 0 6px;
+}
+
+.footer-newsletter button {
+  background: #15803d;
+  border: none;
+  color: #ffffff;
+  padding: 0 16px;
+  cursor: pointer;
+  border-radius: 0 6px 6px 0;
+  font-size: 18px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #1f2937;
+  text-align: center;
+  padding: 20px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+.navbar {
+    height: var(--nav-height);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-btn-container {
+    display: flex;
+    gap: 2rem;
+}
+
+
+
+
+
+

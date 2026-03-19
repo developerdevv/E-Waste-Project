@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eef7f1, #f9fcfa);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(31, 143, 74, 0.1);
+  z-index: 0;
+}
+
+.circle-one {
+  width: 260px;
+  height: 260px;
+  top: -80px;
+  left: -80px;
+}
+
+.circle-two {
+  width: 330px;
+  height: 330px;
+  bottom: -120px;
+  right: -120px;
+}
+
+.login-container {
+  width: 100%;
+  padding: 20px;
+  z-index: 1;
+}
+
+.login-box {
+  max-width: 420px;
+  margin: auto;
+  background: #ffffff;
+  padding: 38px;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.login-box h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #6b6b6b;
+  margin-bottom: 28px;
+}
+
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #15803d;
+  box-shadow: 0 0 0 3px rgba(31, 143, 74, 0.15);
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 18px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #555;
+}
+
+.forgot {
+  text-decoration: none;
+  color: #15803d;
+  font-weight: 500;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(135deg, #1f8f4a, #2cbf6e);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(31, 143, 74, 0.3);
+}
+
+.register-text {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 22px;
+  color: #555;
+}
+
+.register-text a {
+  color: #15803d;
+  font-weight: 600;
+  text-decoration: none;
+}
