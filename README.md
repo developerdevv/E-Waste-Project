@@ -35,6 +35,12 @@ project/
 📸 Screenshots
 
 <img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/062affbc-2517-4c10-842f-e2aa50646a16" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/5ef55ff1-247e-4a99-b313-b2e1eb5ce429" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/816b5410-4857-41bf-824d-4079fb2ede00" />
+<img width="2940" height="1912" alt="image" src="https://github.com/user-attachments/assets/f05c2f5e-526b-4339-8177-e76581f10e10" />
+
+
+
 
 
 ---
@@ -60,6 +66,4 @@ git clone https://github.com/your-username/E-Waste-Project.git
 
 👨‍💻 Author
 
-Devdutt Sharma
-Ishika Agrawal
-Namay Singh
+Devdutt Sharma, Ishika Agrawal and Namay Singh
